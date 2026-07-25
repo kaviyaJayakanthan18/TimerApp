@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple Timer App</title>
+    <link rel="stylesheet" href="styling.css">
+</head>
+<body>
+
+<main class="container">
+
+    <h1>Multiple Timers</h1>
+
+    <!-- Timer Input -->
+    <section class="timer-input">
+
+        <span>Set Timer</span>
+
+        <input
+            type="number"
+            id="hours"
+            placeholder="HH"
+            min="0"
+        >
+
+        <span>:</span>
+
+        <input
+            type="number"
+            id="minutes"
+            placeholder="MM"
+            min="0"
+            max="59"
+        >
+
+        <span>:</span>
+
+        <input
+            type="number"
+            id="seconds"
+            placeholder="SS"
+            min="0"
+            max="59"
+        >
+
+        <button id="startBtn">Start New Timer</button>
+
+    </section>
+
+    <h2>Active Timers</h2>
+
+    <section id="timerContainer">
+
+        <p id="empty">You have no timers currently!</p>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

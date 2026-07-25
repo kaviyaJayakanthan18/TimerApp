@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#1E1E1E;
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.container{
+    width:700px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.timer-input{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    background:#34344A;
+    padding:20px;
+    border-radius:12px;
+    flex-wrap:wrap;
+}
+
+.timer-input input{
+    width:70px;
+    height:40px;
+    text-align:center;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+}
+
+.timer-input button{
+    margin-left:auto;
+    padding:12px 20px;
+    border:none;
+    border-radius:25px;
+    background:#F0F757;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+h2{
+    margin:30px 0 20px;
+}
+
+#timerContainer{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.timer{
+    background:#34344A;
+    padding:18px;
+    border-radius:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.time{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.stopBtn{
+    background:#F0F757;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.finished{
+    background:#F0F757;
+    color:black;
+}
+
+.finished .time{
+    color:red;
+    font-weight:bold;
+}
+
+.finished button{
+    display:none;
+}
+
+#empty{
+    text-align:center;
+    color:#bbb;
+}
